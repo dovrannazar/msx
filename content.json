@@ -1,0 +1,19 @@
+{
+  "type": "pages",
+  "headline": "Family Workout",
+  "pages": [
+    {
+      "items": [
+        {
+          "type": "default",
+          "layout": "0,0,6,4",
+          "color": "msx-glass",
+          "image": "https://dovrannazar.github.io/msx/app/icon.png",
+          "imageFiller": "width-center",
+          "title": "Open Family Workout",
+          "action": "link:https://dovrannazar.github.io/msx/app/index.html"
+        }
+      ]
+    }
+  ]
+}
